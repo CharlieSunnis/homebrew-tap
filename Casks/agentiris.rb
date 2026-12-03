@@ -4,7 +4,7 @@ cask "agentiris" do
 
   url "https://github.com/CharlieSunnis/AgentIris/releases/download/v#{version}/AgentIris-#{version}-mac-arm64.dmg"
   name "AgentIris"
-  desc "Native MagSafe 3 LED, top-edge glow, battery-safe clamshell no-sleep & iCloud phone push for AI Coding Agents"
+  desc "Pure-native MagSafe 3 LED, 4-edge notch glow, battery-safe clamshell no-sleep & iCloud push for AI coding agents"
   homepage "https://github.com/CharlieSunnis/AgentIris"
 
   livecheck do
