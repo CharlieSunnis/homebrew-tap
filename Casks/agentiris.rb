@@ -1,6 +1,6 @@
 cask "agentiris" do
-  version "1.2.0"
-  sha256 "33574635bad45a310b400577ff19a3d653b73dd4ccedd3adb2216abc299135cb"
+  version "1.2.1"
+  sha256 "3cb36a314d381773c2a0fd3865ecb2beacf02dfc743de867ab0535cb7db4dbae"
 
   url "https://github.com/CharlieSunnis/AgentIris/releases/download/v#{version}/AgentIris-#{version}-mac-arm64.dmg"
   name "AgentIris"
