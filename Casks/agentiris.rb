@@ -1,10 +1,10 @@
 cask "agentiris" do
-  version "1.2.1"
-  sha256 "3cb36a314d381773c2a0fd3865ecb2beacf02dfc743de867ab0535cb7db4dbae"
+  version "1.3.0"
+  sha256 "4d663974d3b7185bdc524cfe06c5b28ff903b692aaed1dc7d388ccc44b1f29a7"
 
   url "https://github.com/CharlieSunnis/AgentIris/releases/download/v#{version}/AgentIris-#{version}-mac-arm64.dmg"
   name "AgentIris"
-  desc "Ambient MagSafe 3 LED, 4-edge notch glow, and zero-app alerts for AI coding agents"
+  desc "Pure-native macOS Liquid Glass ambient monitor turning MagSafe 3 LED & screen edges into AI coding agent beacons"
   homepage "https://github.com/CharlieSunnis/AgentIris"
 
   depends_on arch: :arm64
@@ -14,7 +14,7 @@ cask "agentiris" do
 
   postflight do
     system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/AgentIris.app"],
+                   args: ["-cr", "#{appdir}/AgentIris.app"],
                    sudo: false
   end
 
